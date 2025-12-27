@@ -1,2 +1,2 @@
 # mysite
-mt first spring boot project
+my first spring boot project
